@@ -11,7 +11,7 @@ Mode: Experience. Visitor: a freelance client, often not technical, on phone or 
 
 Memorable moment: a large modern house cut open at sunset, with the apps glowing in its rooms.
 
-Open decisions: show or keep hidden the name of the church for Appel du dimanche (today the screenshots say « École de démonstration »); Settled on 2026-12-29: the book lines, degree dates and counts, confirmed by the owner ("All correct"); the cut-out photo the owner sent; the sentence about the child architect lives in the library room, as the card he picked said ("The sentence about the child architect leaves the home page and goes to the 'about you' room").
+Open decisions: show or keep hidden the name of the church for Appel du dimanche (today the screenshots say « Église de démonstration »); Settled on 2026-12-29: the book lines, degree dates and counts, confirmed by the owner ("All correct"); the cut-out photo the owner sent; the sentence about the child architect lives in the library room, as the card he picked said ("The sentence about the child architect leaves the home page and goes to the 'about you' room").
 
 ## Direction contract
 
