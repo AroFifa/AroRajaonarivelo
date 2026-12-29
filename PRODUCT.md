@@ -26,7 +26,7 @@ Success: a visitor who never heard of Aro understands in one screen what he buil
 Facts a generic developer portfolio cannot copy:
 
 1. **He wanted to be an architect as a child, then chose computer science** (IT University, Antananarivo). He still designs before he builds: each personal app has a written specification, a data model and a design document.
-2. **He builds complete apps for real use, alone**: offline-first PWAs that sync between devices, used every day by him or by a real organisation (a Sunday school with 18 classes).
+2. **He builds complete apps for real use, alone**: offline-first PWAs that sync between devices, used every day by him or by a real organisation (a church, for its 18 Sunday classes).
 3. **He works in an ERP company by day** (TOMATE, since April 2024: payroll and HR software, .NET, React, SQL Server).
 
 ## Operating Context
@@ -40,13 +40,13 @@ Facts a generic developer portfolio cannot copy:
 - **Languages:** French and English, with a switch. Confirmed.
 - **Contact shown:** email, LinkedIn, GitHub, and the city (Antananarivo). **No phone number, no home address.** Confirmed.
 - **Contact form:** in the entrance room. The page has no server, so the message goes through the Web3Forms service (free plan) to Aro's inbox. The page does not name the service (Aro's choice). The email link stays under the form. Chosen on 2026-12-29.
-- **Live apps:** AroDo, AroDrala and AroOrina are linked (each visitor gets an empty app). **Appel du dimanche is never linked:** a Sunday school uses it with real people.
+- **Live apps:** AroDo, AroDrala and AroOrina are linked (each visitor gets an empty app). **Appel du dimanche is never linked:** a church uses it with real people.
 - **Photo:** a cut-out portrait with a transparent background, given by the owner on 2026-12-29 (`assets/img/aro.png`). He did not like the first photo with its leafy background.
 - **Projects to show (confirmed):**
   - **AroDo**: tasks, habits and turn-taking between 2 or 3 people; replaces TickTick. PWA, React, TypeScript, Vite, Dexie, TipTap, Cloudflare Workers, end-to-end encrypted sync.
   - **AroDrala**: personal finance in Ariary; replaces a Google Sheet budget tracker. Budget, goals, funds, debts, forecast. PWA, React 19, TypeScript, Tailwind 4, shadcn, Recharts, Dexie.
   - **AroOrina**: guides a founder from an idea to a company in nine stages, after *Business Model Generation* and *The Startup Owner's Manual*. PWA, React, TypeScript, Dexie, Cloudflare Worker.
-  - **Appel du dimanche**: attendance for a Sunday school in Antananarivo (18 classes), works offline on teachers' phones, then syncs. PWA React + API in Rust (axum, sqlx) + PostgreSQL, CI. Private: no public link, no real names of children or teachers, and the name of the church is replaced by « École de démonstration » in the screenshots until the owner says it can be shown.
+  - **Appel du dimanche**: Sunday attendance for a church in Antananarivo (18 classes), works offline on teachers' phones, then syncs. PWA React + API in Rust (axum, sqlx) + PostgreSQL, CI. Private: no public link, no real names of children or teachers, and the name of the church is replaced by « École de démonstration » in the screenshots until the owner says it can be shown.
 - **Experience (from LinkedIn, 2026-12-29):** Développeur, TOMATE, April 2024 to today (.NET, React, DevExpress, SQL Server). Stagiaire développeur, Direction Générale des Impôts, August to November 2023 (React Native, Java, Spring Boot, PostgreSQL): a mobile app for local taxation.
 - **Degrees (checked on 2026-12-29):** MSc « Big Data & Artificial Intelligence », ESTIA Institute of Technology (France), accredited by the Conférence des Grandes Écoles, awarded on 26 June 2026; the programme is BIHAR, followed at IT University through eBIHAR, 2024-2025 (not studied in France). Licence in computer science, option Développement, mention Bien, IT University, promotion 14, 11 July 2024 (public check page: https://www.ituniversity.mg/verifier-diplome/?id=ErAJArEPvwY). Master 1 at IT University, 2023-2024.
 - **Diploma scans are not published:** they carry the date of birth and a signature. The site lists the degrees and links to the public check page.

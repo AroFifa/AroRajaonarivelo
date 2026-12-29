@@ -25,7 +25,7 @@
     'x2.o': 'Direction Générale des Impôts (tax office) · Madagascar',
     'x2.a': 'Development of a mobile app for local taxation.',
     's.proj': 'Projects',
-    'p1': 'Attendance for a Sunday school, on the phone, even with no network.',
+    'p1': 'Sunday attendance for a church, on the phone, even with no network.',
     'p2': 'Tasks, habits and turn-taking, with encrypted sync.',
     'p3': 'Personal budget in ariary: bills, goals, forecast.',
     'p4': 'From an idea to a company, in nine stages.',
