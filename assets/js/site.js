@@ -41,6 +41,11 @@
     'studio.h2': 'The studio: four apps, from plan to screen',
     'studio.p': 'Four apps I designed and built alone, from the specification to the release. The screens show demo data: no real name, no real amount.',
     'tabs.label': 'Screens of the app',
+    'boards.label': 'The four apps',
+    'appel.kind': 'Attendance for a school',
+    'arodo.kind': 'Tasks, turns and habits',
+    'arodrala.kind': 'Budget and spending',
+    'aroorina.kind': 'Starting a company',
     'work.need': 'The need',
     'work.built': 'What I built',
     'work.hood': 'Under the hood',
@@ -324,6 +329,49 @@
     }
     // Dès que la personne retape, l'ancien message d'état s'efface.
     form.addEventListener('input', () => { if (formState === 'sent' || formState === 'failed') setFormState(''); });
+  }
+
+  /* ───── 5. Les planches : quatre applications, une seule ouverte ─────
+     Sans JavaScript, les quatre applications restent l'une sous l'autre et les planches
+     sont de simples liens. Ici, on n'en garde qu'une ouverte, sous la rangée. */
+  const studio = document.getElementById('atelier');
+  const row = studio ? studio.querySelector('.boards__row') : null;
+  const boards = row ? [...row.querySelectorAll('a')] : [];
+  // Dans le dessin de la coupe, les liens sont en SVG : ils n'ont pas de « hash », on lit donc l'attribut.
+  const target = (a) => a.getAttribute('href').slice(1);
+  const works = new Map(boards.map((a) => [target(a), document.getElementById(target(a))]));
+
+  function openWork(id) {
+    if (!works.get(id)) return false;
+    works.forEach((work, key) => { if (work) work.hidden = key !== id; });
+    boards.forEach((a) => {
+      if (target(a) !== id) { a.removeAttribute('aria-current'); return; }
+      a.setAttribute('aria-current', 'true');
+      // la planche choisie reste visible dans la rangée
+      const box = row.getBoundingClientRect();
+      const mine = a.getBoundingClientRect();
+      if (mine.left < box.left || mine.right > box.right) row.scrollBy({ left: mine.left - box.left - parseFloat(getComputedStyle(row).paddingLeft) });
+    });
+    return true;
+  }
+
+  if (boards.length) {
+    studio.classList.add('has-boards');
+    const wanted = location.hash.slice(1);
+    // On arrive de plus loin (une adresse avec #app-…, une pièce de la coupe) : on se pose sur la rangée,
+    // la planche choisie sous les yeux et son application juste dessous.
+    const land = () => { row.scrollIntoView(); row.querySelector('[aria-current]').focus({ preventScroll: true }); };
+    if (openWork(wanted)) land(); else openWork(target(boards[0]));
+
+    // Une planche ouvre son application sans faire bouger la page.
+    document.addEventListener('click', (e) => {
+      const link = e.target.closest('a[href^="#app-"]');
+      if (!link || !openWork(target(link))) return;
+      e.preventDefault();
+      history.replaceState(null, '', link.getAttribute('href'));
+      if (!row.contains(link)) land();
+    });
+    window.addEventListener('hashchange', () => { if (openWork(location.hash.slice(1))) land(); });
   }
 
   /* Sur téléphone, la coupe est plus large que l'écran : on commence sur l'atelier. */

@@ -282,6 +282,7 @@ The home screen fills the height of the window under the beam. The text sits top
 |---|---|
 | under 47.5rem | The CV link leaves the beam. The home drawing is cropped on the house (126 % wide) and its labels are hidden. The front door grid becomes one column. |
 | under 56rem | In the studio, the phone screen comes first and large, then the desktop screen. Library grids become one column. |
+| under 64rem | In the studio, the project boards go from one edge of the screen to the other and scroll sideways. The board cut at the edge says there are more. |
 | under 62rem | The plan becomes one column and the floor plan scrolls sideways (46rem wide at least). The career stair becomes a column, each step 0.9rem more to the right. |
 | from 75rem | The cut wall with the level marks appears on the right. |
 
@@ -296,6 +297,7 @@ Depth comes first from the materials: a room changes colour, a black frame goes 
 ### Shadow Vocabulary
 - **Lit button** (`box-shadow: 0 12px 26px -10px rgba(8, 10, 22, .7)`): under the main button. On hover it grows to `0 18px 32px -10px rgba(8, 10, 22, .8)` and the button moves up 2px.
 - **Desktop screen** (`box-shadow: 0 26px 44px -22px rgba(13, 14, 17, .65)`): a screenshot hung on the formwork wall.
+- **Project board** (`box-shadow: 0 18px 30px -18px rgba(13, 14, 17, .65)`): a small screen hung in the row of boards. On hover it grows to `0 24px 34px -18px rgba(13, 14, 17, .75)` and the board moves up 3px.
 - **Phone screen** (`box-shadow: 0 22px 34px -16px rgba(13, 14, 17, .7)`): the phone in front of the desktop screen.
 - **Portrait** (`box-shadow: 0 30px 50px -24px rgba(0, 0, 0, .7)`): the framed photo in the library.
 - **CV sheet** (`box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .7)`): the paper on the night. Removed in print.
@@ -339,6 +341,14 @@ The system has no card. A room is a full-width band. An app is a block with a 2p
 - **Formwork wall:** the stage behind the screens of one app. Formwork Concrete with joints and tie holes, no border, no radius. The desktop screen takes the width; the phone sits at a bottom corner (19.5 % wide). Every second app is mirrored.
 - **Screen frame:** white behind the image, ink border of 10px (desktop) or 7px with a 1.35rem radius (phone). Screens change with a short fade (0.25s).
 - **Picture frame:** ink border of 8px to 10px. The portrait adds a 2px concrete outline and a warm yellow backdrop.
+
+### Project Boards
+The overview of the studio: one row with a board for each app, above the one app that is open. It keeps the studio short (one app shown, not four).
+- **Board:** a link, not a box. A small desktop screen (8:5) in a 7px ink frame with the board shadow, then the app name (Jost 600, 1.2rem) after its colour square, then one line that says what the app is about (0.92rem, secondary grey).
+- **Row:** a grid in one line, boards of 12.5rem at least, gap `clamp(1rem, 2vw, 1.75rem)`. When the boards do not fit, the row scrolls sideways and stops on each board (scroll snap). The scrollbar is thin and ink.
+- **Chosen board:** full colour, with a level mark (8px sides, 12px high, ink) that sits on a 2px ink line under the row. The other boards are at 66 % until hover or keyboard focus.
+- **Behaviour:** a click opens the app under the row and the page does not move. The open app comes in with a short fade (0.45s). A link from the house drawing, or an address with `#app-…`, opens the app and lands on the row.
+- **Without JavaScript:** the boards are plain links and the four apps stay one under the other, each with its own 2px ink line. The script hides, never the HTML.
 
 ### Navigation
 - **Beam:** black sticky bar, 3.75rem, with a thin paper line under it. Left: the name (Jost 600, 1.08rem). Right: the language switch, the CV link (capitals, 0.85rem), and under 75rem a "rooms" button with a 1.5px paper border.

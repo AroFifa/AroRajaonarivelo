@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=3">
+<link rel="stylesheet" href="assets/css/site.css?v=4">
 </head>
 <body>
 <a class="skip" href="#atelier" data-i18n="skip">Aller au contenu</a>
@@ -231,6 +231,31 @@
       <h2 data-i18n="studio.h2">L'atelier : quatre applications, du plan à l'écran</h2>
       <p data-i18n="studio.p">Quatre applications que j'ai conçues et construites seul, du cahier des charges à la mise en ligne. Les écrans montrent des données de démonstration : aucun vrai nom, aucun vrai montant.</p>
     </header>
+
+    <nav class="boards" aria-label="Les quatre applications" data-i18n-attr="aria-label:boards.label">
+      <ul class="boards__row">
+        <li><a class="board" href="#app-appel" style="--accent:#1f4f9a">
+          <img src="assets/img/room-appel.webp" width="480" height="300" alt="" loading="lazy">
+          <span class="board__name">Appel du dimanche</span>
+          <span class="board__kind" data-i18n="appel.kind">Les présences d'une école</span>
+        </a></li>
+        <li><a class="board" href="#app-arodo" style="--accent:#125b74">
+          <img src="assets/img/room-arodo.webp" width="640" height="400" alt="" loading="lazy">
+          <span class="board__name">AroDo</span>
+          <span class="board__kind" data-i18n="arodo.kind">Tâches, tours et habitudes</span>
+        </a></li>
+        <li><a class="board" href="#app-arodrala" style="--accent:#0e5a43">
+          <img src="assets/img/room-arodrala.webp" width="480" height="300" alt="" loading="lazy">
+          <span class="board__name">AroDrala</span>
+          <span class="board__kind" data-i18n="arodrala.kind">Budget et dépenses</span>
+        </a></li>
+        <li><a class="board" href="#app-aroorina" style="--accent:#b8431f">
+          <img src="assets/img/room-aroorina.webp" width="480" height="300" alt="" loading="lazy">
+          <span class="board__name">AroOrina</span>
+          <span class="board__kind" data-i18n="aroorina.kind">Créer son entreprise</span>
+        </a></li>
+      </ul>
+    </nav>
 
     <article class="work" style="--accent:#1f4f9a" id="app-appel">
       <header class="work__head">
@@ -615,6 +640,6 @@
 </section>
 
 </main>
-<script src="assets/js/site.js?v=4" defer></script>
+<script src="assets/js/site.js?v=5" defer></script>
 </body>
 </html>
