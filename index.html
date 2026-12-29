@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aro Rajaonarivelo · Développeur full-stack à Antananarivo</title>
+<meta name="description" content="Aro Rajaonarivelo, développeur full-stack à Antananarivo. Je dessine le plan, puis je bâtis l'application : web, mobile, hors ligne.">
+<meta name="theme-color" content="#0d0e11">
+<meta property="og:title" content="Aro Rajaonarivelo · Développeur full-stack">
+<meta property="og:description" content="Je dessine le plan. Puis je bâtis l'app.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=3">
+</head>
+<body>
+<a class="skip" href="#atelier" data-i18n="skip">Aller au contenu</a>
+
+<header class="beam">
+  <a class="beam__name" href="#arrivee">Aro Rajaonarivelo</a>
+  <div class="beam__tools">
+    <div class="lang" role="group" aria-label="Langue" data-i18n-attr="aria-label:lang.label">
+      <button type="button" class="lang__btn" data-lang="fr" aria-pressed="true">FR</button>
+      <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="beam__cv" href="cv.html" data-i18n="nav.cv">CV</a>
+    <button type="button" class="beam__menu" aria-expanded="false" aria-controls="rooms" data-i18n="nav.menu">Pièces</button>
+  </div>
+</header>
+
+<nav class="levels" id="rooms" aria-label="Pièces de la maison" data-i18n-attr="aria-label:nav.label">
+  <ol>
+    <li><a href="#arrivee" data-i18n="nav.arrivee">Arrivée</a></li>
+    <li><a href="#atelier" data-i18n="nav.atelier">Atelier</a></li>
+    <li><a href="#plan" data-i18n="nav.plan">Plan</a></li>
+    <li><a href="#sejour" data-i18n="nav.sejour">Séjour</a></li>
+    <li><a href="#bibliotheque" data-i18n="nav.biblio">Bibliothèque</a></li>
+    <li><a href="#entree" data-i18n="nav.entree">Entrée</a></li>
+    <li class="levels__cv"><a href="cv.html" data-i18n="nav.cvLong">Le CV</a></li>
+  </ol>
+</nav>
+
+<main>
+
+<!-- ───────── Arrivée ───────── -->
+<section class="arrival" id="arrivee">
+  <div class="arrival__copy">
+    <h1 data-i18n-html="hero.h1">Je dessine le plan.<br>Puis je bâtis l'app.</h1>
+    <p data-i18n="hero.p">Aro Rajaonarivelo, développeur full-stack à Antananarivo. Je conçois et je construis des applications web et mobiles qui servent tous les jours, même sans Internet.</p>
+    <div class="arrival__actions">
+      <a class="btn btn--lit" href="#entree" data-i18n="hero.cta">Parler de votre projet</a>
+      <a class="btn btn--line" href="#atelier" data-i18n="hero.cta2">Visiter l'atelier</a>
+    </div>
+  </div>
+
+  <div class="arrival__drawing">
+    <svg class="villa" viewBox="0 0 1600 640" aria-labelledby="villa-t villa-d" role="img">
+      <title id="villa-t" data-i18n="hero.svgTitle">Coupe d'une villa au coucher du soleil</title>
+      <desc id="villa-d" data-i18n="hero.svgDesc">Une grande maison moderne coupée en deux. Chaque pièce éclairée mène à une partie du site.</desc>
+      <defs>
+        <pattern id="earth" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <line x1="0" y1="0" x2="0" y2="13" class="hatch"/>
+        </pattern>
+        <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ffe3a6"/><stop offset="1" stop-color="#ffc55a"/>
+        </linearGradient>
+        <clipPath id="clip-atelier"><rect x="800" y="326" width="232" height="145"/></clipPath>
+        <clipPath id="clip-plan"><rect x="548" y="450" width="128" height="80"/></clipPath>
+        <clipPath id="clip-belv"><rect x="800" y="186" width="122" height="76"/></clipPath>
+        <clipPath id="clip-sejour"><rect x="1272" y="318" width="118" height="74"/></clipPath>
+      </defs>
+
+      <!-- collines au loin -->
+      <path class="hill hill--far" d="M0 470C180 400 330 410 520 446S860 372 1120 430s320-34 480 0V560H0Z"/>
+      <path class="hill hill--near" d="M640 560C860 496 1080 524 1290 500s230-30 310-20V560Z"/>
+
+      <!-- arbre sur la colline -->
+      <g class="ink-light">
+        <path d="M150 406V300M150 340l-26-34M150 322l30-40"/>
+        <path d="M150 300c-52 6-88-26-82-66 4-30 30-46 52-44 8-26 44-36 70-18 30-10 62 14 58 46 22 14 22 50-6 62-14 22-54 28-92 20Z"/>
+        <path class="thin" d="M96 246c10-14 26-20 40-16M150 214c14-10 32-8 42 4M178 262c12-2 24-10 28-22M112 276c12 8 30 8 42-2"/>
+      </g>
+
+      <!-- terrain coupé -->
+      <path class="earth" d="M0 404C120 404 220 420 300 432H520V560H1600V640H0Z"/>
+      <path class="earth-hatch" d="M0 404C120 404 220 420 300 432H520V560H1600V640H0Z" fill="url(#earth)"/>
+      <path class="ground" d="M0 404C120 404 220 420 300 432M1100 560h90M1480 560h120"/>
+
+      <!-- bassin -->
+      <rect class="water" x="1190" y="562" width="290" height="40"/>
+      <path class="water-line" d="M1204 574h70M1300 574h46M1372 584h84M1218 590h60"/>
+      <path class="concrete-line" d="M1190 560v44h290v-44"/>
+
+      <!-- pièces éclairées : chaque pièce est une porte -->
+      <a href="#entree" class="room" style="--i:0">
+        <rect class="lit" x="312" y="290" width="204" height="128"/>
+        <g class="ink">
+          <path d="M414 290v34M400 324h28l-6 14h-16Z"/>
+          <path d="M344 400h92M352 400v18M428 400v18"/>
+          <path d="M468 322v10M484 322v10M500 322v10"/>
+        </g>
+        <text class="room__name" x="326" y="382" data-i18n="room.entree">ENTRÉE</text>
+      </a>
+
+      <a href="#bibliotheque" class="room" style="--i:1">
+        <rect class="lit" x="524" y="290" width="232" height="128"/>
+        <g class="books">
+          <rect x="546" y="304" width="7" height="24" fill="#c4563c"/><rect x="555" y="308" width="6" height="20" fill="#17223f"/><rect x="563" y="302" width="8" height="26" fill="#27564a"/><rect x="573" y="310" width="6" height="18" fill="#0d0e11"/><rect x="581" y="305" width="7" height="23" fill="#2ab0bd"/><rect x="590" y="309" width="6" height="19" fill="#5a4576"/><rect x="604" y="304" width="7" height="24" fill="#0d0e11"/><rect x="613" y="308" width="7" height="20" fill="#c4563c"/><rect x="628" y="303" width="8" height="25" fill="#17223f"/><rect x="638" y="310" width="6" height="18" fill="#27564a"/>
+          <rect x="546" y="340" width="8" height="24" fill="#17223f"/><rect x="556" y="344" width="6" height="20" fill="#c4563c"/><rect x="570" y="338" width="7" height="26" fill="#0d0e11"/><rect x="579" y="345" width="7" height="19" fill="#2ab0bd"/><rect x="594" y="340" width="6" height="24" fill="#27564a"/><rect x="602" y="343" width="8" height="21" fill="#5a4576"/><rect x="612" y="339" width="6" height="25" fill="#c4563c"/><rect x="630" y="342" width="7" height="22" fill="#0d0e11"/>
+          <rect x="546" y="378" width="7" height="22" fill="#27564a"/><rect x="555" y="374" width="8" height="26" fill="#0d0e11"/><rect x="565" y="380" width="6" height="20" fill="#5a4576"/><rect x="580" y="376" width="7" height="24" fill="#c4563c"/><rect x="589" y="379" width="7" height="21" fill="#17223f"/><rect x="606" y="375" width="8" height="25" fill="#2ab0bd"/><rect x="622" y="378" width="6" height="22" fill="#0d0e11"/><rect x="630" y="374" width="8" height="26" fill="#27564a"/>
+        </g>
+        <g class="ink">
+          <path d="M540 298h110v104H540ZM540 328h110M540 364h110"/>
+          <path d="M676 418v-26c0-8 6-12 14-12h14c8 0 12 4 12 12v26M670 402h52"/>
+          <path d="M750 418v-42"/>
+        </g>
+        <text class="room__name" x="664" y="312" data-i18n="room.biblioShort">BIBLIO.</text>
+      </a>
+
+      <a href="#atelier" class="room" style="--i:2">
+        <rect class="lit" x="762" y="290" width="332" height="270"/>
+        <image href="assets/img/room-arodo.webp" x="800" y="326" width="232" height="145" preserveAspectRatio="xMidYMin slice" clip-path="url(#clip-atelier)"/>
+        <g class="ink">
+          <rect x="800" y="326" width="232" height="145" class="frame"/>
+          <path d="M796 522h170M808 522v38M954 522v38M836 522v-16h44v16"/>
+          <circle cx="1052" cy="497" r="7"/><path d="M1052 504c-9 2-11 10-11 22v10M1052 504c9 2 11 10 11 22v10M1046 526v34M1058 526v34"/>
+          <path d="M880 290v14M980 290v14"/>
+        </g>
+        <text class="room__name" x="800" y="500" data-i18n="room.atelier">ATELIER</text>
+      </a>
+
+      <a href="#plan" class="room" style="--i:3">
+        <rect class="lit" x="526" y="432" width="228" height="128"/>
+        <image href="assets/img/room-appel.webp" x="548" y="450" width="128" height="80" preserveAspectRatio="xMidYMin slice" clip-path="url(#clip-plan)"/>
+        <g class="ink">
+          <rect x="548" y="450" width="128" height="80" class="frame"/>
+          <path d="M690 524l52-20M700 520v40M734 507v53M694 560h46"/>
+          <circle cx="716" cy="470" r="5"/><circle cx="728" cy="470" r="5"/><path d="M716 475v20M728 475v20"/>
+        </g>
+        <text class="room__name" x="548" y="550" data-i18n="room.plan">PLANS</text>
+      </a>
+
+      <a href="#sejour" class="room" style="--i:4">
+        <rect class="lit" x="1106" y="290" width="308" height="128"/>
+        <image href="assets/img/room-arodrala.webp" x="1272" y="318" width="118" height="74" preserveAspectRatio="xMidYMin slice" clip-path="url(#clip-sejour)"/>
+        <g class="ink">
+          <rect x="1272" y="318" width="118" height="74" class="frame"/>
+          <path d="M1130 418v-22c0-6 4-10 10-10h78c6 0 10 4 10 10v22M1124 404h110M1136 386v-14h86v14"/>
+          <path d="M1250 418v-70M1238 348h24l-5-16h-14Z"/>
+        </g>
+        <text class="room__name" x="1130" y="312" data-i18n="room.sejour">SÉJOUR</text>
+      </a>
+
+      <a href="#app-aroorina" class="room" style="--i:5">
+        <rect class="lit" x="770" y="172" width="324" height="104"/>
+        <image href="assets/img/room-aroorina.webp" x="800" y="186" width="122" height="76" preserveAspectRatio="xMidYMin slice" clip-path="url(#clip-belv)"/>
+        <g class="ink">
+          <rect x="800" y="186" width="122" height="76" class="frame"/>
+          <path d="M1040 276l18-44 18 44M1058 232l-30-24M1022 204l12 8"/>
+        </g>
+        <text class="room__name" x="944" y="262" data-i18n="room.belv">BELVÉDÈRE</text>
+      </a>
+
+      <!-- dalles de béton -->
+      <g class="concrete">
+        <rect x="270" y="276" width="1190" height="14"/>
+        <rect x="300" y="418" width="462" height="14"/>
+        <rect x="1094" y="418" width="326" height="14"/>
+        <rect x="520" y="560" width="580" height="12"/>
+        <rect x="1100" y="560" width="90" height="8"/>
+        <rect x="736" y="160" width="392" height="12"/>
+        <path class="vcol" d="M1330 560l-40-128M1330 560l40-128"/>
+      </g>
+
+      <!-- murs coupés (poché) -->
+      <g class="poche">
+        <rect x="300" y="290" width="12" height="32"/>
+        <rect x="760" y="172" width="10" height="104"/>
+        <rect x="1094" y="172" width="12" height="104"/>
+        <rect x="514" y="290" width="12" height="282"/>
+        <rect x="754" y="432" width="10" height="128"/>
+        <rect x="1094" y="290" width="12" height="282"/>
+      </g>
+      <rect class="door" x="301" y="322" width="10" height="96"/>
+      <path class="glass" d="M1415 290v128M1420 290v128M1415 354h5"/>
+
+      <!-- toit-terrasse -->
+      <g class="ink-light">
+        <path d="M1120 262h320M1120 262v14M1200 262v14M1280 262v14M1360 262v14M1440 262v14"/>
+        <path d="M1250 276v-36M1250 252l-14-14M1250 246l12-12"/>
+        <path d="M1250 240c-22 4-38-10-34-28 2-12 14-20 24-18 6-12 26-14 36-4 14-2 26 10 22 24 8 8 4 24-10 26-10 8-26 8-38 0Z"/>
+      </g>
+
+      <!-- sous le porte-à-faux -->
+      <g class="ink-light">
+        <circle cx="1150" cy="496" r="7"/><path d="M1150 503c-9 2-11 10-11 22v10M1150 503c9 2 11 10 11 22v10M1144 526v34M1156 526v34"/>
+      </g>
+
+      <!-- niveaux -->
+      <g class="annot annot--sky">
+        <path d="M1470 160h106M1470 276h106M1470 432h106" stroke-dasharray="5 5"/>
+        <path class="mark" d="M1548 160l-8-12h16ZM1548 276l-8-12h16ZM1548 432l-8-12h16Z"/>
+        <text x="1496" y="148">+9.90</text>
+        <text x="1496" y="264">+7.10</text>
+        <text x="1496" y="420">+3.20</text>
+      </g>
+      <g class="annot">
+        <path class="mark" d="M1560 560l-8-12h16Z"/>
+        <text x="1506" y="548">±0.00</text>
+      </g>
+
+      <!-- cotes -->
+      <g class="annot">
+        <path d="M300 620h1120M294 626l12-12M514 626l12-12M754 626l12-12M1094 626l12-12M1414 626l12-12"/>
+        <text x="410" y="612" text-anchor="middle">5.50</text>
+        <text x="640" y="612" text-anchor="middle">6.00</text>
+        <text x="930" y="612" text-anchor="middle">8.50</text>
+        <text x="1146" y="612" text-anchor="middle">8.00</text>
+        <text class="annot__title" x="40" y="588" data-i18n="hero.cut">COUPE AA′</text>
+        <text x="40" y="608" data-i18n="hero.cutHint">Entrez par une pièce</text>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- ───────── Atelier ───────── -->
+<section class="studio" id="atelier">
+  <div class="wrap">
+    <header class="head">
+      <h2 data-i18n="studio.h2">L'atelier : quatre applications, du plan à l'écran</h2>
+      <p data-i18n="studio.p">Quatre applications que j'ai conçues et construites seul, du cahier des charges à la mise en ligne. Les écrans montrent des données de démonstration : aucun vrai nom, aucun vrai montant.</p>
+    </header>
+
+    <article class="work" style="--accent:#1f4f9a" id="app-appel">
+      <header class="work__head">
+        <h3>Appel du dimanche</h3>
+        <p class="work__promise" data-i18n="appel.promise">Faire l'appel sans réseau, pour dix-huit classes.</p>
+      </header>
+      <div class="work__media" data-gallery>
+        <div class="work__stage">
+          <a class="zoom zoom--desk" href="assets/shots/appel/04-tableau-de-bord-desktop.webp" target="_blank" rel="noopener"><img class="shot shot--desk" src="assets/shots/appel/04-tableau-de-bord-desktop.webp" width="2880" height="1800" alt="Appel du dimanche, sur ordinateur : tableau de bord du bureau, 15 classes pointées sur 18." data-i18n-attr="alt:appel.altDesk" loading="lazy"></a>
+          <a class="zoom zoom--phone" href="assets/shots/appel/02-pointage-phone.webp" target="_blank" rel="noopener"><img class="shot shot--phone" src="assets/shots/appel/02-pointage-phone.webp" width="1170" height="2532" alt="Sur téléphone : un enseignant marque présent ou absent chaque élève de son groupe." data-i18n-attr="alt:appel.altPhone" loading="lazy"></a>
+        </div>
+        <div class="tabs" role="group" aria-label="Écrans de l'application" data-i18n-attr="aria-label:tabs.label">
+          <button type="button" aria-pressed="true" data-desk="assets/shots/appel/04-tableau-de-bord-desktop.webp" data-phone="assets/shots/appel/02-pointage-phone.webp" data-i18n="appel.t1">Pointer</button>
+          <button type="button" aria-pressed="false" data-desk="assets/shots/appel/06-releve-desktop.webp" data-phone="assets/shots/appel/03-hors-ligne-phone.webp" data-i18n="appel.t2">Hors ligne</button>
+          <button type="button" aria-pressed="false" data-desk="assets/shots/appel/05-eleves-desktop.webp" data-phone="assets/shots/appel/01-aujourdhui-phone.webp" data-i18n="appel.t3">Le bureau</button>
+        </div>
+        <p class="work__hint" data-i18n="work.hint">Touchez un écran pour le voir en grand.</p>
+      </div>
+      <div class="work__text">
+        <dl>
+          <div><dt data-i18n="work.need">Le besoin</dt><dd data-i18n="appel.need">Chaque dimanche, des enseignants pointent leurs élèves à l'église, souvent sans Internet. Le bureau de l'école recopiait des feuilles papier.</dd></div>
+          <div><dt data-i18n="work.built">Ce que j'ai bâti</dt><dd data-i18n="appel.built">Une seule application : sur le téléphone pour pointer, sur l'ordinateur pour le bureau. Le pointage attend sur le téléphone, puis part dès que le réseau revient. C'est le serveur qui décide des droits de chacun.</dd></div>
+          <div><dt data-i18n="work.hood">Sous le capot</dt><dd data-i18n="appel.hood">Application installable en React, hors ligne. API en Rust, base PostgreSQL avec 36 migrations, contrôles automatiques à chaque envoi de code.</dd></div>
+        </dl>
+        <ul class="stack" aria-label="Outils" data-i18n-attr="aria-label:work.tools"><li>React</li><li>TypeScript</li><li>Rust · axum</li><li>PostgreSQL</li><li>IndexedDB</li><li>GitHub Actions</li></ul>
+        <p class="work__note" data-i18n="appel.note">Projet privé, utilisé chaque dimanche par une école : pas de lien public.</p>
+      </div>
+    </article>
+
+    <article class="work work--flip" style="--accent:#125b74" id="app-arodo">
+      <header class="work__head">
+        <h3>AroDo</h3>
+        <p class="work__promise" data-i18n="arodo.promise">L'application qui sait à qui c'est le tour.</p>
+      </header>
+      <div class="work__media" data-gallery>
+        <div class="work__stage">
+          <a class="zoom zoom--desk" href="assets/shots/arodo/01-aujourdhui-desktop.webp" target="_blank" rel="noopener"><img class="shot shot--desk" src="assets/shots/arodo/01-aujourdhui-desktop.webp" width="2880" height="1800" alt="AroDo, sur ordinateur : la page du jour avec les tâches, les tours et les habitudes." data-i18n-attr="alt:arodo.altDesk" loading="lazy"></a>
+          <a class="zoom zoom--phone" href="assets/shots/arodo/01-aujourdhui-phone.webp" target="_blank" rel="noopener"><img class="shot shot--phone" src="assets/shots/arodo/01-aujourdhui-phone.webp" width="1170" height="2532" alt="AroDo sur téléphone, même page du jour." data-i18n-attr="alt:arodo.altPhone" loading="lazy"></a>
+        </div>
+        <div class="tabs" role="group" aria-label="Écrans de l'application" data-i18n-attr="aria-label:tabs.label">
+          <button type="button" aria-pressed="true" data-desk="assets/shots/arodo/01-aujourdhui-desktop.webp" data-phone="assets/shots/arodo/01-aujourdhui-phone.webp" data-i18n="arodo.t1">Aujourd'hui</button>
+          <button type="button" aria-pressed="false" data-desk="assets/shots/arodo/02-tours-desktop.webp" data-phone="assets/shots/arodo/02-tours-phone.webp" data-i18n="arodo.t2">Tours</button>
+          <button type="button" aria-pressed="false" data-desk="assets/shots/arodo/03-habitude-desktop.webp" data-phone="assets/shots/arodo/03-habitude-phone.webp" data-i18n="arodo.t3">Habitude</button>
+          <button type="button" aria-pressed="false" data-desk="assets/shots/arodo/05-calendrier-desktop.webp" data-phone="assets/shots/arodo/05-calendrier-phone.webp" data-i18n="arodo.t4">Calendrier</button>
+        </div>
+        <p class="work__hint" data-i18n="work.hint">Touchez un écran pour le voir en grand.</p>
+      </div>
+      <div class="work__text">
+        <dl>
+          <div><dt data-i18n="work.need">Le besoin</dt><dd data-i18n="arodo.need">Un seul outil pour les tâches, les habitudes, le calendrier, les notes, et les corvées partagées à deux ou trois. Un jour manqué ne doit jamais bloquer aujourd'hui.</dd></div>
+          <div><dt data-i18n="work.built">Ce que j'ai bâti</dt><dd data-i18n="arodo.built">Chaque décision est une ligne de journal : fait, passé ou manqué. Tout le reste se calcule, donc tout s'annule. Le tour avance quand la tâche est faite, pas quand la date change.</dd></div>
+          <div><dt data-i18n="work.hood">Sous le capot</dt><dd data-i18n="arodo.hood">Application installable, utilisable sans Internet. La synchronisation est chiffrée sur l'appareil : le serveur ne peut rien lire. Les rappels arrivent même application fermée. Près de 250 tests.</dd></div>
+        </dl>
+        <ul class="stack" aria-label="Outils" data-i18n-attr="aria-label:work.tools"><li>React</li><li>TypeScript</li><li>Vite</li><li>Dexie</li><li>TipTap</li><li>Cloudflare Workers</li><li>Web Push</li></ul>
+        <p class="work__open"><a class="btn btn--ink" href="https://arodo.rajaonariveloarofifaliana.workers.dev/" target="_blank" rel="noopener" data-i18n="work.open">Ouvrir l'application</a> <span data-i18n="work.openNote">Elle s'ouvre vide : chaque visiteur a ses propres données, dans son navigateur.</span></p>
+        <p class="work__note" data-i18n="arodo.note">Je l'utilise tous les jours, sur l'ordinateur et sur le téléphone.</p>
+      </div>
+    </article>
+
+    <article class="work" style="--accent:#0e5a43" id="app-arodrala">
+      <header class="work__head">
+        <h3>AroDrala</h3>
+        <p class="work__promise" data-i18n="arodrala.promise">Savoir combien il reste, avant d'acheter.</p>
+      </header>
+      <div class="work__media" data-gallery>
+        <div class="work__stage">
+          <a class="zoom zoom--desk" href="assets/shots/arodrala/02-mois-desktop.webp" target="_blank" rel="noopener"><img class="shot shot--desk" src="assets/shots/arodrala/02-mois-desktop.webp" width="2880" height="1800" alt="AroDrala, sur ordinateur : résumé du mois et budget en trois parts." data-i18n-attr="alt:arodrala.altDesk" loading="lazy"></a>
+          <a class="zoom zoom--phone" href="assets/shots/arodrala/01-accueil-phone.webp" target="_blank" rel="noopener"><img class="shot shot--phone" src="assets/shots/arodrala/01-accueil-phone.webp" width="1170" height="2532" alt="AroDrala sur téléphone : ce qui reste utilisable aujourd'hui." data-i18n-attr="alt:arodrala.altPhone" loading="lazy"></a>
+        </div>
+        <div class="tabs" role="group" aria-label="Écrans de l'application" data-i18n-attr="aria-label:tabs.label">
+          <button type="button" aria-pressed="true" data-desk="assets/shots/arodrala/02-mois-desktop.webp" data-phone="assets/shots/arodrala/01-accueil-phone.webp" data-i18n="arodrala.t1">Le mois</button>
+          <button type="button" aria-pressed="false" data-desk="assets/shots/arodrala/03-objectifs-desktop.webp" data-phone="assets/shots/arodrala/03-objectifs-phone.webp" data-i18n="arodrala.t2">Objectifs</button>
+          <button type="button" aria-pressed="false" data-desk="assets/shots/arodrala/05-prevision-desktop.webp" data-phone="assets/shots/arodrala/04-echeances-phone.webp" data-i18n="arodrala.t3">Prévision</button>
+          <button type="button" aria-pressed="false" data-desk="assets/shots/arodrala/06-accueil-flou-desktop.webp" data-phone="assets/shots/arodrala/06-accueil-flou-phone.webp" data-i18n="arodrala.t4">Montants floutés</button>
+        </div>
+        <p class="work__hint" data-i18n="work.hint">Touchez un écran pour le voir en grand.</p>
+      </div>
+      <div class="work__text">
+        <dl>
+          <div><dt data-i18n="work.need">Le besoin</dt><dd data-i18n="arodrala.need">Remplacer un tableur de budget par une application rapide : au marché, d'une seule main, souvent en espèces, en ariary.</dd></div>
+          <div><dt data-i18n="work.built">Ce que j'ai bâti</dt><dd data-i18n="arodrala.built">Le budget du mois en trois parts : besoins, imprévus, économies. Des charges à leurs vraies dates, des objectifs financés par ordre de priorité, des fonds mis de côté, et une prévision qui ne touche jamais aux vraies données.</dd></div>
+          <div><dt data-i18n="work.hood">Sous le capot</dt><dd data-i18n="arodrala.hood">Aucune banque reliée : les données restent sur les appareils. Les montants sont floutés tant qu'on ne les touche pas. Sauvegarde chiffrée, verrou par empreinte. Plus de 600 tests.</dd></div>
+        </dl>
+        <ul class="stack" aria-label="Outils" data-i18n-attr="aria-label:work.tools"><li>React 19</li><li>TypeScript</li><li>Tailwind</li><li>Recharts</li><li>Dexie</li><li>WebAuthn</li></ul>
+        <p class="work__open"><a class="btn btn--ink" href="https://arodrala.rajaonariveloarofifaliana.workers.dev/" target="_blank" rel="noopener" data-i18n="work.open">Ouvrir l'application</a> <span data-i18n="work.openNote">Elle s'ouvre vide : chaque visiteur a ses propres données, dans son navigateur.</span></p>
+        <p class="work__note" data-i18n="arodrala.note">Conçue pour remplacer mon tableur de budget.</p>
+      </div>
+    </article>
+
+    <article class="work work--flip" style="--accent:#b8431f" id="app-aroorina">
+      <header class="work__head">
+        <h3>AroOrina</h3>
+        <p class="work__promise" data-i18n="aroorina.promise">D'une idée à une entreprise, en neuf étapes.</p>
+      </header>
+      <div class="work__media" data-gallery>
+        <div class="work__stage">
+          <a class="zoom zoom--desk" href="assets/shots/aroorina/01-route-desktop.webp" target="_blank" rel="noopener"><img class="shot shot--desk" src="assets/shots/aroorina/01-route-desktop.webp" width="2880" height="1800" alt="AroOrina, sur ordinateur : la route en neuf étapes, avec le repère Vous êtes ici." data-i18n-attr="alt:aroorina.altDesk" loading="lazy"></a>
+          <a class="zoom zoom--phone" href="assets/shots/aroorina/02-canevas-phone.webp" target="_blank" rel="noopener"><img class="shot shot--phone" src="assets/shots/aroorina/02-canevas-phone.webp" width="1170" height="2532" alt="AroOrina sur téléphone : le canevas et ses hypothèses." data-i18n-attr="alt:aroorina.altPhone" loading="lazy"></a>
+        </div>
+        <div class="tabs" role="group" aria-label="Écrans de l'application" data-i18n-attr="aria-label:tabs.label">
+          <button type="button" aria-pressed="true" data-desk="assets/shots/aroorina/01-route-desktop.webp" data-phone="assets/shots/aroorina/02-canevas-phone.webp" data-i18n="aroorina.t1">La route</button>
+          <button type="button" aria-pressed="false" data-desk="assets/shots/aroorina/02-canevas-desktop.webp" data-phone="assets/shots/aroorina/01-route-phone.webp" data-i18n="aroorina.t2">Le canevas</button>
+          <button type="button" aria-pressed="false" data-desk="assets/shots/aroorina/03-test-probleme-desktop.webp" data-phone="assets/shots/aroorina/03-test-probleme-phone.webp" data-i18n="aroorina.t3">Un test</button>
+          <button type="button" aria-pressed="false" data-desk="assets/shots/aroorina/04-argent-desktop.webp" data-phone="assets/shots/aroorina/04-argent-phone.webp" data-i18n="aroorina.t4">L'argent</button>
+        </div>
+        <p class="work__hint" data-i18n="work.hint">Touchez un écran pour le voir en grand.</p>
+      </div>
+      <div class="work__text">
+        <dl>
+          <div><dt data-i18n="work.need">Le besoin</dt><dd data-i18n="aroorina.need">Quand on fonde une entreprise, on ne sait pas toujours quoi faire ensuite. Deux livres donnent une méthode ; il fallait la rendre utilisable.</dd></div>
+          <div><dt data-i18n="work.built">Ce que j'ai bâti</dt><dd data-i18n="aroorina.built">Une route de neuf étapes, avec « Vous êtes ici ». Chaque note du canevas est une hypothèse : à tester, validée ou invalidée. On passe à l'étape suivante par des critères de sortie.</dd></div>
+          <div><dt data-i18n="work.hood">Sous le capot</dt><dd data-i18n="aroorina.hood">Toute la méthode tient dans un seul fichier de configuration. Utilisable sans Internet, avec une copie pour les autres appareils. 60 tests, seulement 4 dépendances.</dd></div>
+        </dl>
+        <ul class="stack" aria-label="Outils" data-i18n-attr="aria-label:work.tools"><li>React</li><li>TypeScript</li><li>Dexie</li><li>Cloudflare Workers</li><li>D1</li></ul>
+        <p class="work__open"><a class="btn btn--ink" href="https://aroorina.rajaonariveloarofifaliana.workers.dev/" target="_blank" rel="noopener" data-i18n="work.open">Ouvrir l'application</a> <span data-i18n="work.openNote">Elle s'ouvre vide : chaque visiteur a ses propres données, dans son navigateur.</span></p>
+        <p class="work__note" data-i18n-html="aroorina.note">« Orina » vient de <i lang="mg">manorina</i> : fonder, bâtir.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ───────── Plan ───────── -->
+<section class="plan" id="plan">
+  <div class="wrap">
+    <header class="head">
+      <h2 data-i18n="plan.h2">Le plan : comment je travaille</h2>
+      <p data-i18n="plan.p">Avant le code, un plan. Chaque projet suit les mêmes quatre temps.</p>
+    </header>
+  </div>
+  <div class="wrap plan__grid">
+    <div class="plan__text">
+      <ol class="steps">
+        <li><h3 data-i18n="plan.s1">Écouter et écrire</h3><p data-i18n="plan.s1p">Je note le besoin avec vos mots : qui utilise l'application, où, et ce qui doit absolument marcher. Vous relisez, vous corrigez.</p></li>
+        <li><h3 data-i18n="plan.s2">Dessiner</h3><p data-i18n="plan.s2p">Un cahier des charges court, le modèle des données, une maquette où l'on peut cliquer. Vous voyez l'application avant qu'elle existe.</p></li>
+        <li><h3 data-i18n="plan.s3">Bâtir</h3><p data-i18n="plan.s3p">Par petits lots, chacun testé. L'application marche d'abord hors ligne, puis elle se synchronise.</p></li>
+        <li><h3 data-i18n="plan.s4">Remettre les clés</h3><p data-i18n="plan.s4p">La mise en ligne, un guide d'utilisation, et un code propre que quelqu'un d'autre peut reprendre.</p></li>
+      </ol>
+    </div>
+
+    <div class="plan__drawing" tabindex="0" role="group" aria-label="Plan de la villa. Chaque pièce mène à une partie du site." data-i18n-attr="aria-label:plan.drawing">
+      <svg class="floor" viewBox="24 16 962 668" role="img" aria-labelledby="floor-t">
+        <title id="floor-t" data-i18n="plan.svgTitle">Plan de la villa et de son jardin</title>
+        <defs>
+          <pattern id="paving" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 0h26M0 0v26" class="pave"/></pattern>
+        </defs>
+
+        <!-- allée -->
+        <path class="path" d="M40 190h180"/>
+        <!-- sentier -->
+        <path class="trail" d="M800 150c40-30 70-20 90-56s40-40 90-52"/>
+        <text class="floor__small" x="640" y="44" data-i18n="plan.trail">vers les collines</text>
+
+        <!-- arbres -->
+        <g class="tree">
+          <circle cx="110" cy="92" r="46"/><circle cx="110" cy="92" r="6"/><path d="M82 70c14-10 34-10 48-2M76 104c10 16 40 24 62 10"/>
+          <circle cx="902" cy="560" r="54"/><circle cx="902" cy="560" r="6"/><path d="M870 536c16-12 44-12 60-2M864 580c14 18 52 22 74 6"/>
+          <circle cx="610" cy="620" r="34"/><circle cx="610" cy="620" r="5"/>
+        </g>
+
+        <!-- terrasse et bassin -->
+        <rect class="terrace" x="560" y="290" width="330" height="170"/>
+        <rect x="560" y="290" width="330" height="170" fill="url(#paving)"/>
+        <a href="#jardin" class="zone">
+          <rect class="pool" x="660" y="340" width="200" height="92"/>
+          <path class="pool-line" d="M676 362h60M756 362h40M700 386h80M690 410h50M770 410h60"/>
+          <text class="floor__label floor__label--dark" x="676" y="330" data-i18n="plan.pool">BASSIN</text>
+        </a>
+
+        <!-- court de tennis -->
+        <a href="#jardin" class="zone">
+          <rect class="clay" x="50" y="420" width="475" height="220"/>
+          <path class="court" d="M78 448h419v164H78ZM78 468h419M78 592h419M183 468v124M392 468v124M183 530h209M287.5 440v180"/>
+          <text class="floor__label" x="62" y="412" data-i18n="plan.court">COURT DE TENNIS</text>
+        </a>
+
+        <!-- demi-terrain de basket -->
+        <a href="#jardin" class="zone">
+          <rect class="hard" x="250" y="40" width="250" height="60"/>
+          <path class="court" d="M250 40h250v60H250ZM345 40v38h60V40M345 78a30 30 0 0 0 60 0M300 40c10 44 140 44 150 0"/>
+          <circle class="court" cx="375" cy="50" r="5"/>
+          <text class="floor__label" x="512" y="76" data-i18n="plan.hoop">PANIER</text>
+        </a>
+
+        <!-- maison : sol, pièces, murs -->
+        <rect class="slab" x="220" y="110" width="560" height="160"/>
+        <a href="#entree" class="zone zone--room"><rect x="226" y="116" width="104" height="148"/><text class="floor__label floor__label--dark" x="238" y="250" data-i18n="room.entree">ENTRÉE</text></a>
+        <a href="#bibliotheque" class="zone zone--room"><rect x="336" y="116" width="114" height="148"/><text class="floor__label floor__label--dark" x="346" y="250" data-i18n="room.biblioShort">BIBLIO.</text></a>
+        <a href="#atelier" class="zone zone--room zone--void"><rect x="456" y="116" width="158" height="148"/><text class="floor__label floor__label--dark" x="468" y="250" data-i18n="room.atelier">ATELIER</text></a>
+        <a href="#sejour" class="zone zone--room"><rect x="620" y="116" width="154" height="148"/><text class="floor__label floor__label--dark" x="632" y="250" data-i18n="room.sejour">SÉJOUR</text></a>
+
+        <g class="furn">
+          <path d="M350 126h86v14h-86ZM362 126v14M374 126v14M386 126v14M398 126v14M410 126v14M422 126v14"/>
+          <path d="M456 116l158 148M614 116L456 264" stroke-dasharray="6 6"/>
+          <path d="M640 136h64v30h-64ZM640 136v-8h64v8M724 140h30v30h-30Z"/>
+          <path d="M342 176h46M342 188h46M342 200h46M342 212h46M342 224h46M342 176v48M388 176v48"/>
+        </g>
+
+        <g class="wall">
+          <path d="M220 110h560M220 270h130M400 270h60M610 270h20M220 110v50M220 220v50M780 110v160M333 110v40M333 196v74M453 110v160M617 110v40M617 190v80"/>
+        </g>
+        <path class="glassplan" d="M350 270h50M460 270h150M630 270h150"/>
+        <path class="swing" d="M220 160h46a46 46 0 0 1-46 46"/>
+
+        <!-- trait de coupe -->
+        <g class="cutline">
+          <path d="M150 190h70M780 190h90" stroke-dasharray="14 6 3 6"/>
+          <path d="M150 190v-22M870 190v-22"/>
+          <text x="140" y="160">A</text><text x="862" y="160">A′</text>
+        </g>
+
+        <!-- nord et échelle -->
+        <g class="north">
+          <circle cx="930" cy="250" r="26"/><path d="M930 230l9 34-9-8-9 8Z"/><text x="924" y="216">N</text>
+        </g>
+        <g class="scale">
+          <path d="M700 660h200M700 654v12M750 656v8M800 654v12M900 654v12"/>
+          <text x="694" y="646">0</text><text x="792" y="646">5</text><text x="886" y="646">10 m</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── Séjour ───────── -->
+<section class="living" id="sejour">
+  <div class="wrap">
+    <header class="head">
+      <h2 data-i18n="living.h2">Le séjour : mon parcours</h2>
+      <p data-i18n="living.p">Une marche après l'autre : les études, le stage, le premier poste.</p>
+    </header>
+
+    <ol class="stairs">
+      <li style="--n:0"><time>2019 – 2023</time><h3 data-i18n="living.e1">Licence en informatique</h3><p data-i18n="living.e1p">IT University, Antananarivo. Option développement, mention Bien. Diplôme délivré en juillet 2024.</p></li>
+      <li style="--n:1"><time data-i18n="living.e2t">Août – nov. 2023</time><h3 data-i18n="living.e2">Stage, Direction Générale des Impôts</h3><p data-i18n="living.e2p">Une application mobile pour la fiscalité de proximité. React Native, Java, Spring Boot, PostgreSQL.</p></li>
+      <li style="--n:2"><time>2023 – 2024</time><h3 data-i18n="living.e3">Master 1 en informatique</h3><p data-i18n="living.e3p">IT University, Antananarivo.</p></li>
+      <li style="--n:3"><time data-i18n="living.e4t">Depuis avril 2024</time><h3 data-i18n="living.e4">Développeur chez TOMATE</h3><p data-i18n="living.e4p">Un logiciel de paie et de ressources humaines. .NET, React, SQL Server, DevExpress.</p></li>
+      <li style="--n:4"><time>2024 – 2025</time><h3 data-i18n="living.e5">MSc Big Data &amp; Artificial Intelligence</h3><p data-i18n="living.e5p">Diplôme de l'ESTIA (France), délivré en juin 2026. Programme BIHAR, suivi à IT University avec eBIHAR.</p></li>
+    </ol>
+
+    <div class="living__grid">
+      <div>
+        <h3 data-i18n="living.deg">Les diplômes</h3>
+        <ul class="degrees">
+          <li>
+            <b>MSc Big Data &amp; Artificial Intelligence</b>
+            <span data-i18n="living.d1s">ESTIA Institute of Technology, France · études 2024 – 2025 · délivré en juin 2026</span>
+            <p data-i18n="living.d1p">Master of Science accrédité par la Conférence des Grandes Écoles. Programme BIHAR, suivi à IT University avec eBIHAR.</p>
+          </li>
+          <li>
+            <b data-i18n="living.d2">Licence en informatique, option Développement</b>
+            <span data-i18n="living.d2s">IT University, Antananarivo · études 2019 – 2023 · délivré en juillet 2024 · mention Bien</span>
+            <p><a href="https://www.ituniversity.mg/verifier-diplome/?id=ErAJArEPvwY" rel="noopener" data-i18n="living.d2v">Vérifier ce diplôme sur le site d'IT University</a></p>
+          </li>
+        </ul>
+        <h3 data-i18n="living.certs">Les certificats</h3>
+        <ul class="plain">
+          <li>Python Developer <span>Sololearn, 2023</span></li>
+          <li>JavaScript Algorithms and Data Structures <span>freeCodeCamp, 2023</span></li>
+          <li>Responsive Web Design <span>freeCodeCamp, 2023</span></li>
+          <li>Back End Development and APIs <span>freeCodeCamp, 2023</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="living.tools">La boîte à outils</h3>
+        <dl class="kit">
+          <div><dt data-i18n="living.k1">Langages</dt><dd>C#, TypeScript, JavaScript, Python, Java, Rust, SQL</dd></div>
+          <div><dt data-i18n="living.k2">Écrans</dt><dd>React, React Native, Tailwind, DevExpress</dd></div>
+          <div><dt data-i18n="living.k3">Serveurs</dt><dd>.NET, Node.js, Spring Boot, axum, Cloudflare Workers</dd></div>
+          <div><dt data-i18n="living.k4">Données</dt><dd>SQL Server, PostgreSQL, MongoDB, Oracle, IndexedDB</dd></div>
+          <div><dt data-i18n="living.k5">Méthode</dt><dd data-i18n="living.k5d">Agile / Scrum, Git, Jira, tests automatiques, intégration continue</dd></div>
+          <div><dt data-i18n="living.k6">Langues</dt><dd data-i18n="living.langs">Malgache (langue maternelle), français (B2), anglais (B2)</dd></div>
+        </dl>
+        <a class="btn btn--line" href="cv.html" data-i18n="living.cv">Voir le CV complet</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── Bibliothèque et jardin ───────── -->
+<section class="library" id="bibliotheque">
+  <div class="wrap">
+    <div class="library__top">
+      <figure class="portrait">
+        <img src="assets/img/aro.png" width="614" height="819" alt="Portrait d'Aro Rajaonarivelo, souriant, en veste noire." data-i18n-attr="alt:lib.photoAlt" loading="lazy">
+      </figure>
+      <div class="library__story">
+        <h2 data-i18n="lib.h2">La bibliothèque et le jardin : qui je suis</h2>
+        <p class="lead" data-i18n="lib.lead">Enfant, je voulais être architecte. J'ai choisi l'informatique, à IT University, et j'ai gardé le réflexe : dessiner le plan avant de bâtir.</p>
+        <p data-i18n="lib.p">Le reste du temps, je lis et je bouge. Les livres sont sur l'étagère, le sport est au jardin.</p>
+      </div>
+    </div>
+
+    <div class="shelf">
+      <div class="shelf__row" aria-hidden="true">
+        <span class="spine" style="--c:#d56a4e;--h:92%"><b>Atomic Habits</b></span>
+        <span class="spine" style="--c:#d6d8d3;--h:100%;--t:#0d0e11"><b>The Obstacle Is the Way</b></span>
+        <span class="spine" style="--c:#2ab0bd;--h:84%;--t:#0d0e11"><b>Spy the Lie</b></span>
+        <span class="spine" style="--c:#ffcf70;--h:96%;--t:#0d0e11"><b>You Say More Than You Think</b></span>
+      </div>
+      <ul class="shelf__list">
+        <li><cite>Atomic Habits</cite><span>James Clear</span><p data-i18n="lib.b1">De petits pas chaque jour valent mieux qu'un grand effort rare.</p></li>
+        <li><cite>The Obstacle Is the Way</cite><span>Ryan Holiday</span><p data-i18n="lib.b2">Ce qui bloque le chemin devient le chemin.</p></li>
+        <li><cite>Spy the Lie</cite><span>Philip Houston, Michael Floyd, Susan Carnicero</span><p data-i18n="lib.b3">Écouter ce qui est dit, et la façon dont c'est dit.</p></li>
+        <li><cite>You Say More Than You Think</cite><span>Janine Driver</span><p data-i18n="lib.b4">Dans une réunion, le corps parle aussi.</p></li>
+      </ul>
+    </div>
+
+    <div class="garden" id="jardin">
+      <h3 data-i18n="lib.garden">Au jardin</h3>
+      <ul class="garden__plates">
+        <li>
+          <svg viewBox="0 0 240 150" aria-hidden="true"><rect class="clay" width="240" height="150"/><path class="court" d="M24 22h192v106H24ZM24 38h192M24 112h192M72 38v74M168 38v74M72 75h96M120 14v122"/></svg>
+          <span data-i18n="lib.s1">Tennis</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 240 150" aria-hidden="true"><rect class="hillbg" width="240" height="150"/><path class="contour" d="M-10 120c50-30 90-10 130-34s70-50 130-46M-10 96c46-28 84-12 124-34s64-44 136-42M-10 72c40-24 80-14 116-32s58-34 144-34M40 150c20-24 60-22 90-40s50-24 120-20"/><path class="trailp" d="M18 132c30-16 44-36 70-40s36-30 60-36 40-22 70-30"/><circle class="peak" cx="218" cy="26" r="5"/></svg>
+          <span data-i18n="lib.s2">Randonnée</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 240 150" aria-hidden="true"><rect class="hard" width="240" height="150"/><path class="court" d="M20 16h200v134M20 16v134M86 16v70h68V16M86 86a34 34 0 0 0 68 0M44 16c8 100 144 100 152 0"/><circle class="court" cx="120" cy="30" r="7"/></svg>
+          <span data-i18n="lib.s3">Basketball</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── Entrée ───────── -->
+<section class="entry" id="entree">
+  <div class="wrap entry__grid">
+    <svg class="doorway" viewBox="0 0 360 420" aria-hidden="true">
+      <defs><linearGradient id="doorglow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3a6"/><stop offset="1" stop-color="#ffb84a"/></linearGradient></defs>
+      <rect class="concrete" x="20" y="40" width="320" height="16"/>
+      <rect class="poche" x="60" y="56" width="18" height="324"/>
+      <rect class="poche" x="282" y="56" width="18" height="324"/>
+      <rect x="78" y="56" width="204" height="324" fill="url(#doorglow)"/>
+      <path class="ink" d="M180 56v324M96 76h66v284H96ZM198 76h66v284h-66ZM166 220v28"/>
+      <rect class="concrete" x="0" y="380" width="360" height="12"/>
+      <path class="ink-light" d="M318 200h24v34h-24Z"/><circle class="bell" cx="330" cy="217" r="6"/>
+      <path class="annot" d="M20 404h320M14 410l12-12M334 410l12-12"/>
+    </svg>
+    <div class="entry__text">
+      <h2 data-i18n="entry.h2">L'entrée : sonnez</h2>
+      <p data-i18n="entry.p">Un projet, une idée, une question ? Écrivez-moi ici. Je réponds en malgache, en français ou en anglais.</p>
+      <form class="form" id="contact" action="https://api.web3forms.com/submit" method="post" data-sending="Envoi…" data-sent="Merci, votre message est parti. Je vous réponds par e-mail." data-failed="Le message n'est pas parti. Réessayez, ou écrivez-moi à l'adresse ci-dessous." data-i18n-attr="data-sending:form.sending,data-sent:form.sent,data-failed:form.failed">
+        <input type="hidden" name="access_key" value="f82c6010-beee-417b-9ac0-bdceae363fa3">
+        <input type="hidden" name="subject" value="Portfolio : nouveau message">
+        <input type="hidden" name="from_name" value="Portfolio Aro Rajaonarivelo">
+        <input type="hidden" name="redirect" value="https://arofifa.github.io/AroRajaonarivelo/?sent=1#entree">
+        <!-- Piège à robots : une personne ne voit pas cette case, un robot la coche. -->
+        <input class="form__trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form__field">
+          <label for="contact-name" data-i18n="form.name">Votre nom</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="80">
+        </p>
+        <p class="form__field">
+          <label for="contact-email" data-i18n="form.email">Votre e-mail</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="120">
+        </p>
+        <p class="form__field form__field--wide">
+          <label for="contact-message" data-i18n="form.message">Votre message</label>
+          <textarea id="contact-message" name="message" rows="5" required maxlength="4000"></textarea>
+        </p>
+        <p class="form__send">
+          <button class="btn btn--lit btn--big" type="submit" data-i18n="form.send">Envoyer le message</button>
+        </p>
+        <p class="form__status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="entry__mail"><span data-i18n="entry.or">Ou par e-mail :</span> <a href="mailto:rajaonariveloarofifaliana@gmail.com">rajaonariveloarofifaliana@gmail.com</a></p>
+      <ul class="entry__links">
+        <li><a href="https://www.linkedin.com/in/aro-fifaliana-rajaonarivelo/" rel="me noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/AroFifa" rel="me noopener">GitHub</a></li>
+        <li><a href="cv.html" data-i18n="entry.cv">CV</a></li>
+      </ul>
+      <p class="entry__place">Antananarivo, Madagascar</p>
+    </div>
+  </div>
+  <footer class="foot wrap">
+    <p>© 2026 Aro Rajaonarivelo</p>
+    <p data-i18n="foot.made">Dessiné et bâti à Antananarivo.</p>
+  </footer>
+</section>
+
+</main>
+<script src="assets/js/site.js?v=4" defer></script>
+</body>
+</html>

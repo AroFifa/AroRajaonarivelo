@@ -1,0 +1,53 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-29T08:54:30.077Z",
+        "reason": "agent triage 2026-12-29: sections, step rows and plan carry real padding (4-8rem, 1.15rem); book spines stand on the shelf by design. Measured in the render, no text touches an edge."
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-29T08:54:30.148Z",
+        "reason": "agent triage 2026-12-29: the halo is the setting sun of the villa scene, an object of the drawing, not a decorative glow."
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          "cv.html"
+        ],
+        "createdAt": "2026-12-29T08:54:30.234Z",
+        "reason": "agent triage 2026-12-29: cv.html is an A4 print sheet set in pt (8.7pt body). On screens of 66rem and more the sheet is zoomed 1.28; below, it switches to a fluid 1rem layout."
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "cv.html"
+        ],
+        "createdAt": "2026-12-29T08:54:30.328Z",
+        "reason": "agent triage 2026-12-29: cv.html is an A4 print sheet set in pt (8.7pt body). On screens of 66rem and more the sheet is zoomed 1.28; below, it switches to a fluid 1rem layout."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "cv.html"
+        ],
+        "createdAt": "2026-12-29T08:54:30.417Z",
+        "reason": "agent triage 2026-12-29: cv.html is an A4 print sheet set in pt (8.7pt body). On screens of 66rem and more the sheet is zoomed 1.28; below, it switches to a fluid 1rem layout."
+      }
+    ]
+  }
+}

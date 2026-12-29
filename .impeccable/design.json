@@ -1,0 +1,628 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T09:08:19.452Z",
+  "title": "Design System: Aro Rajaonarivelo · Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "light": {
+        "role": "primary",
+        "displayName": "Window Light",
+        "tonalRamp": [
+          "oklch(15% 0.065 85)",
+          "oklch(27% 0.104 85)",
+          "oklch(39% 0.130 85)",
+          "oklch(51% 0.130 85)",
+          "oklch(63% 0.130 85)",
+          "oklch(75% 0.104 85)",
+          "oklch(86% 0.065 85)",
+          "oklch(95% 0.033 85)"
+        ]
+      },
+      "light-hi": {
+        "role": "primary",
+        "displayName": "Bright Window",
+        "tonalRamp": [
+          "oklch(15% 0.045 88)",
+          "oklch(27% 0.072 88)",
+          "oklch(39% 0.090 88)",
+          "oklch(51% 0.090 88)",
+          "oklch(63% 0.090 88)",
+          "oklch(75% 0.072 88)",
+          "oklch(86% 0.045 88)",
+          "oklch(95% 0.022 88)"
+        ]
+      },
+      "night": {
+        "role": "secondary",
+        "displayName": "Night Sky",
+        "tonalRamp": [
+          "oklch(15% 0.035 268)",
+          "oklch(27% 0.056 268)",
+          "oklch(39% 0.070 268)",
+          "oklch(51% 0.070 268)",
+          "oklch(63% 0.070 268)",
+          "oklch(75% 0.056 268)",
+          "oklch(86% 0.035 268)",
+          "oklch(95% 0.018 268)"
+        ]
+      },
+      "dusk": {
+        "role": "secondary",
+        "displayName": "Dusk Violet",
+        "tonalRamp": [
+          "oklch(15% 0.045 290)",
+          "oklch(27% 0.072 290)",
+          "oklch(39% 0.090 290)",
+          "oklch(51% 0.090 290)",
+          "oklch(63% 0.090 290)",
+          "oklch(75% 0.072 290)",
+          "oklch(86% 0.045 290)",
+          "oklch(95% 0.022 290)"
+        ]
+      },
+      "dusk-low": {
+        "role": "secondary",
+        "displayName": "Low Dusk",
+        "tonalRamp": [
+          "oklch(15% 0.040 277)",
+          "oklch(27% 0.064 277)",
+          "oklch(39% 0.080 277)",
+          "oklch(51% 0.080 277)",
+          "oklch(63% 0.080 277)",
+          "oklch(75% 0.064 277)",
+          "oklch(86% 0.040 277)",
+          "oklch(95% 0.020 277)"
+        ]
+      },
+      "deep": {
+        "role": "secondary",
+        "displayName": "Deep Night",
+        "tonalRamp": [
+          "oklch(15% 0.022 270)",
+          "oklch(27% 0.036 270)",
+          "oklch(39% 0.045 270)",
+          "oklch(51% 0.045 270)",
+          "oklch(63% 0.045 270)",
+          "oklch(75% 0.036 270)",
+          "oklch(86% 0.022 270)",
+          "oklch(95% 0.011 270)"
+        ]
+      },
+      "garden": {
+        "role": "tertiary",
+        "displayName": "Garden Green",
+        "tonalRamp": [
+          "oklch(15% 0.030 172)",
+          "oklch(27% 0.048 172)",
+          "oklch(39% 0.060 172)",
+          "oklch(51% 0.060 172)",
+          "oklch(63% 0.060 172)",
+          "oklch(75% 0.048 172)",
+          "oklch(86% 0.030 172)",
+          "oklch(95% 0.015 172)"
+        ]
+      },
+      "clay": {
+        "role": "tertiary",
+        "displayName": "Clay Court",
+        "tonalRamp": [
+          "oklch(15% 0.070 35)",
+          "oklch(27% 0.112 35)",
+          "oklch(39% 0.140 35)",
+          "oklch(51% 0.140 35)",
+          "oklch(63% 0.140 35)",
+          "oklch(75% 0.112 35)",
+          "oklch(86% 0.070 35)",
+          "oklch(95% 0.035 35)"
+        ]
+      },
+      "pool": {
+        "role": "tertiary",
+        "displayName": "Pool Turquoise",
+        "tonalRamp": [
+          "oklch(15% 0.050 205)",
+          "oklch(27% 0.080 205)",
+          "oklch(39% 0.100 205)",
+          "oklch(51% 0.100 205)",
+          "oklch(63% 0.100 205)",
+          "oklch(75% 0.080 205)",
+          "oklch(86% 0.050 205)",
+          "oklch(95% 0.025 205)"
+        ]
+      },
+      "glass": {
+        "role": "tertiary",
+        "displayName": "Window Glass",
+        "tonalRamp": [
+          "oklch(15% 0.025 200)",
+          "oklch(27% 0.040 200)",
+          "oklch(39% 0.050 200)",
+          "oklch(51% 0.050 200)",
+          "oklch(63% 0.050 200)",
+          "oklch(75% 0.040 200)",
+          "oklch(86% 0.025 200)",
+          "oklch(95% 0.013 200)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Cut Wall Ink",
+        "tonalRamp": [
+          "oklch(15% 0.003 270)",
+          "oklch(27% 0.005 270)",
+          "oklch(39% 0.006 270)",
+          "oklch(51% 0.006 270)",
+          "oklch(63% 0.006 270)",
+          "oklch(75% 0.005 270)",
+          "oklch(86% 0.003 270)",
+          "oklch(95% 0.002 270)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Drawing Paper",
+        "tonalRamp": [
+          "oklch(15% 0.007 90)",
+          "oklch(27% 0.011 90)",
+          "oklch(39% 0.014 90)",
+          "oklch(51% 0.014 90)",
+          "oklch(63% 0.014 90)",
+          "oklch(75% 0.011 90)",
+          "oklch(86% 0.007 90)",
+          "oklch(95% 0.004 90)"
+        ]
+      },
+      "concrete": {
+        "role": "neutral",
+        "displayName": "Raw Concrete",
+        "tonalRamp": [
+          "oklch(15% 0.003 130)",
+          "oklch(27% 0.005 130)",
+          "oklch(39% 0.006 130)",
+          "oklch(51% 0.006 130)",
+          "oklch(63% 0.006 130)",
+          "oklch(75% 0.005 130)",
+          "oklch(86% 0.003 130)",
+          "oklch(95% 0.002 130)"
+        ]
+      },
+      "formwork": {
+        "role": "neutral",
+        "displayName": "Formwork Concrete",
+        "tonalRamp": [
+          "oklch(15% 0.004 130)",
+          "oklch(27% 0.006 130)",
+          "oklch(39% 0.007 130)",
+          "oklch(51% 0.007 130)",
+          "oklch(63% 0.007 130)",
+          "oklch(75% 0.006 130)",
+          "oklch(86% 0.004 130)",
+          "oklch(95% 0.002 130)"
+        ]
+      },
+      "concrete-shade": {
+        "role": "neutral",
+        "displayName": "Concrete Shade",
+        "tonalRamp": [
+          "oklch(15% 0.006 255)",
+          "oklch(27% 0.010 255)",
+          "oklch(39% 0.012 255)",
+          "oklch(51% 0.012 255)",
+          "oklch(63% 0.012 255)",
+          "oklch(75% 0.010 255)",
+          "oklch(86% 0.006 255)",
+          "oklch(95% 0.003 255)"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "tonalRamp": [
+          "oklch(15% 0.014 280)",
+          "oklch(27% 0.022 280)",
+          "oklch(39% 0.028 280)",
+          "oklch(51% 0.028 280)",
+          "oklch(63% 0.028 280)",
+          "oklch(75% 0.022 280)",
+          "oklch(86% 0.014 280)",
+          "oklch(95% 0.007 280)"
+        ]
+      },
+      "moss": {
+        "role": "neutral",
+        "displayName": "Moss",
+        "tonalRamp": [
+          "oklch(15% 0.010 160)",
+          "oklch(27% 0.016 160)",
+          "oklch(39% 0.020 160)",
+          "oklch(51% 0.020 160)",
+          "oklch(63% 0.020 160)",
+          "oklch(75% 0.016 160)",
+          "oklch(86% 0.010 160)",
+          "oklch(95% 0.005 160)"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet White",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(39% 0.000 0)",
+          "oklch(51% 0.000 0)",
+          "oklch(63% 0.000 0)",
+          "oklch(75% 0.000 0)",
+          "oklch(86% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "sheet-text": {
+        "role": "neutral",
+        "displayName": "Sheet Text",
+        "tonalRamp": [
+          "oklch(15% 0.004 260)",
+          "oklch(27% 0.006 260)",
+          "oklch(39% 0.008 260)",
+          "oklch(51% 0.008 260)",
+          "oklch(63% 0.008 260)",
+          "oklch(75% 0.006 260)",
+          "oklch(86% 0.004 260)",
+          "oklch(95% 0.002 260)"
+        ]
+      },
+      "sheet-soft": {
+        "role": "neutral",
+        "displayName": "Sheet Soft",
+        "tonalRamp": [
+          "oklch(15% 0.007 258)",
+          "oklch(27% 0.011 258)",
+          "oklch(39% 0.014 258)",
+          "oklch(51% 0.014 258)",
+          "oklch(63% 0.014 258)",
+          "oklch(75% 0.011 258)",
+          "oklch(86% 0.007 258)",
+          "oklch(95% 0.004 258)"
+        ]
+      },
+      "sheet-rule": {
+        "role": "neutral",
+        "displayName": "Sheet Rule",
+        "tonalRamp": [
+          "oklch(15% 0.005 258)",
+          "oklch(27% 0.008 258)",
+          "oklch(39% 0.010 258)",
+          "oklch(51% 0.010 258)",
+          "oklch(63% 0.010 258)",
+          "oklch(75% 0.008 258)",
+          "oklch(86% 0.005 258)",
+          "oklch(95% 0.003 258)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The one sentence on the home sky."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "One per room."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "The name of each app."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "Steps, stair steps, sub-headings in a room (1.12rem to 1.45rem)."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The promise under an app name, the first sentence of the story."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All sentences, 52ch to 62ch wide."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Short capitals: level marks, list terms, dates (0.78rem to 0.85rem, 0.08em to 0.14em)."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Text of buttons."
+      },
+      "sheet-title": {
+        "displayName": "Sheet Title",
+        "purpose": "The name on the CV sheet."
+      },
+      "sheet-heading": {
+        "displayName": "Sheet Heading",
+        "purpose": "CV section heading in capitals, with a level mark."
+      },
+      "sheet-body": {
+        "displayName": "Sheet Body",
+        "purpose": "CV text on the A4 sheet."
+      }
+    },
+    "gradients": [
+      {
+        "name": "dusk-sky",
+        "value": "linear-gradient(180deg, #17223f 0%, #2b2c5b 27%, #5a4576 46%, #b55f6b 61%, #ef8f5c 73%, #f7b56d 86%)",
+        "purpose": "The home sky, from night at the top to coral at the horizon."
+      },
+      {
+        "name": "living-sky",
+        "value": "linear-gradient(180deg, #3b3568, #232853)",
+        "purpose": "The living room."
+      },
+      {
+        "name": "library-sky",
+        "value": "linear-gradient(180deg, #232853, #17223f 22rem)",
+        "purpose": "The library and the garden."
+      },
+      {
+        "name": "entry-sky",
+        "value": "linear-gradient(180deg, #17223f, #0b1022 14rem)",
+        "purpose": "The front door."
+      }
+    ],
+    "shadows": [
+      {
+        "name": "lit-button",
+        "value": "0 12px 26px -10px rgba(8, 10, 22, .7)",
+        "purpose": "Under the main button."
+      },
+      {
+        "name": "lit-button-hover",
+        "value": "0 18px 32px -10px rgba(8, 10, 22, .8)",
+        "purpose": "Main button on hover, with a 2px lift."
+      },
+      {
+        "name": "screen-desk",
+        "value": "0 26px 44px -22px rgba(13, 14, 17, .65)",
+        "purpose": "Desktop screenshot hung on the formwork wall."
+      },
+      {
+        "name": "screen-phone",
+        "value": "0 22px 34px -16px rgba(13, 14, 17, .7)",
+        "purpose": "Phone screenshot in front of the desktop one."
+      },
+      {
+        "name": "portrait",
+        "value": "0 30px 50px -24px rgba(0, 0, 0, .7)",
+        "purpose": "The framed photo in the library."
+      },
+      {
+        "name": "sheet",
+        "value": "0 30px 60px -20px rgba(0, 0, 0, .7)",
+        "purpose": "The CV sheet on the night. Removed in print."
+      },
+      {
+        "name": "door-glow",
+        "value": "drop-shadow(0 34px 50px rgba(255, 184, 74, .28))",
+        "purpose": "Warm light under the front door drawing (a filter, not a box-shadow)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Easing for every move: button lift, menu, screen fade, lights."
+      },
+      {
+        "name": "light-on",
+        "value": ".9s, delay calc(var(--i) * 170ms + 350ms), from opacity .06",
+        "purpose": "Room lights switch on one by one, once, at load."
+      },
+      {
+        "name": "button-lift",
+        "value": "translate .35s, box-shadow .35s, background-color .2s",
+        "purpose": "Hover of the lit button."
+      },
+      {
+        "name": "menu-open",
+        "value": "opacity .25s, translate .25s (from -.5rem)",
+        "purpose": "The room menu under 75rem."
+      },
+      {
+        "name": "screen-swap",
+        "value": "opacity .25s (to .35 while the new image loads)",
+        "purpose": "Changing the screens of an app."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none; transition: none; scroll-behavior: auto",
+        "purpose": "All motion is off when the visitor asks for less motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "47.5rem"
+      },
+      {
+        "name": "stage",
+        "value": "56rem"
+      },
+      {
+        "name": "grid",
+        "value": "62rem"
+      },
+      {
+        "name": "cv-sheet",
+        "value": "66rem"
+      },
+      {
+        "name": "cut-wall",
+        "value": "75rem"
+      }
+    ],
+    "focus": [
+      {
+        "name": "on-dark",
+        "value": "3px solid #ffcf70, offset 3px"
+      },
+      {
+        "name": "on-concrete",
+        "value": "3px solid #0d0e11, offset 3px"
+      },
+      {
+        "name": "on-sheet",
+        "value": "3px solid #17223f, offset 2px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Lit Button",
+      "kind": "button",
+      "refersTo": "button-lit",
+      "description": "The main action. A lit window on the night.",
+      "html": "<div class=\"ds-night\"><a class=\"ds-btn-lit\" href=\"#\">Parler de votre projet</a></div>",
+      "css": ".ds-night { padding: 1.5rem; background: var(--night, #17223f); } .ds-btn-lit { display: inline-flex; align-items: center; min-height: 3rem; padding: .8rem 1.35rem; font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 600; font-size: 1rem; letter-spacing: .03em; text-decoration: none; border: 2px solid transparent; border-radius: 2px; background: var(--light, #ffcf70); color: var(--ink, #0d0e11); box-shadow: 0 12px 26px -10px rgba(8, 10, 22, .7); transition: background-color .2s, box-shadow .35s cubic-bezier(.16, 1, .3, 1), translate .35s cubic-bezier(.16, 1, .3, 1); } .ds-btn-lit:hover { background: var(--light-hi, #ffe3a6); translate: 0 -2px; box-shadow: 0 18px 32px -10px rgba(8, 10, 22, .8); } .ds-btn-lit:active { translate: 0 0; } .ds-btn-lit:focus-visible { outline: 3px solid var(--light, #ffcf70); outline-offset: 3px; }"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "The second action. An outline in the text colour.",
+      "html": "<div class=\"ds-night2\"><a class=\"ds-btn-line\" href=\"#\">Visiter l'atelier</a></div>",
+      "css": ".ds-night2 { padding: 1.5rem; background: var(--night, #17223f); color: #f3efe6; } .ds-btn-line { display: inline-flex; align-items: center; min-height: 3rem; padding: .8rem 1.35rem; font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 600; font-size: 1rem; letter-spacing: .03em; text-decoration: none; color: inherit; border: 2px solid currentColor; border-radius: 2px; transition: background-color .2s; } .ds-btn-line:hover { background: rgba(243, 239, 230, .14); } .ds-btn-line:focus-visible { outline: 3px solid var(--light, #ffcf70); outline-offset: 3px; }"
+    },
+    {
+      "name": "Language Switch",
+      "kind": "custom",
+      "refersTo": "lang-switch",
+      "description": "Two square cells in the beam. The active one is lit.",
+      "html": "<div class=\"ds-beam\"><div class=\"ds-lang\"><button class=\"ds-lang-btn\" aria-pressed=\"true\">FR</button><button class=\"ds-lang-btn\" aria-pressed=\"false\">EN</button></div></div>",
+      "css": ".ds-beam { display: flex; align-items: center; height: 3.75rem; padding-inline: 1.25rem; background: var(--ink, #0d0e11); border-bottom: 1px solid rgba(243, 239, 230, .22); } .ds-lang { display: flex; border: 1.5px solid rgba(243, 239, 230, .45); } .ds-lang-btn { min-width: 2.75rem; height: 2.5rem; border: 0; background: transparent; color: #c9cde0; font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 600; font-size: .85rem; letter-spacing: .08em; cursor: pointer; } .ds-lang-btn:hover { color: #f3efe6; } .ds-lang-btn[aria-pressed=\"true\"] { background: var(--light, #ffcf70); color: var(--ink, #0d0e11); } .ds-lang-btn:focus-visible { outline: 3px solid var(--light, #ffcf70); outline-offset: 3px; }"
+    },
+    {
+      "name": "Level Wall",
+      "kind": "nav",
+      "refersTo": "level-mark",
+      "description": "The room list on the black cut wall. A level mark for each room; the current room is lit.",
+      "html": "<nav class=\"ds-levels\"><ol><li><a href=\"#\" aria-current=\"true\">Arrivée</a></li><li><a href=\"#\">Atelier</a></li><li><a href=\"#\">Plan</a></li><li><a href=\"#\">Séjour</a></li></ol></nav>",
+      "css": ".ds-levels { width: 10rem; background: var(--ink, #0d0e11); border-left: 1px solid rgba(243, 239, 230, .22); } .ds-levels ol { list-style: none; margin: 0; padding: 0; } .ds-levels a { position: relative; display: block; padding: .95rem .6rem .95rem 2.1rem; font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 500; font-size: .8rem; letter-spacing: .13em; text-transform: uppercase; text-decoration: none; color: #a9adb8; } .ds-levels a::before { content: \"\"; position: absolute; left: .75rem; top: 50%; translate: 0 -70%; border: 6px solid transparent; border-top: 9px solid currentColor; border-bottom: 0; opacity: .55; } .ds-levels a::after { content: \"\"; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(243, 239, 230, .14); } .ds-levels a:hover { color: #f3efe6; } .ds-levels a[aria-current=\"true\"] { color: var(--light, #ffcf70); } .ds-levels a[aria-current=\"true\"]::before { opacity: 1; } .ds-levels a:focus-visible { outline: 3px solid var(--light, #ffcf70); outline-offset: 3px; }"
+    },
+    {
+      "name": "Screen Tabs",
+      "kind": "chip",
+      "refersTo": "screen-tab",
+      "description": "Choose which screens of an app are shown. Sits on concrete.",
+      "html": "<div class=\"ds-concrete\"><button class=\"ds-tab\" aria-pressed=\"true\">Pointer</button><button class=\"ds-tab\" aria-pressed=\"false\">Hors ligne</button><button class=\"ds-tab\" aria-pressed=\"false\">Le bureau</button></div>",
+      "css": ".ds-concrete { display: flex; flex-wrap: wrap; gap: .5rem; padding: 1.25rem; background: var(--concrete, #d6d8d3); } .ds-tab { min-height: 2.75rem; padding: .5rem .95rem; border: 2px solid #0d0e11; background: transparent; color: #0d0e11; font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 500; font-size: .92rem; letter-spacing: .04em; cursor: pointer; transition: background-color .2s; } .ds-tab:hover { background: rgba(13, 14, 17, .1); } .ds-tab[aria-pressed=\"true\"] { background: #0d0e11; color: #f3efe6; } .ds-tab:focus-visible { outline: 3px solid #0d0e11; outline-offset: 3px; }"
+    },
+    {
+      "name": "Stack Chip",
+      "kind": "chip",
+      "refersTo": "stack-chip",
+      "description": "A small outlined label for a technology. Not clickable.",
+      "html": "<ul class=\"ds-stack\"><li>React</li><li>TypeScript</li><li>Rust</li><li>PostgreSQL</li></ul>",
+      "css": ".ds-stack { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: 0; padding: 1.25rem; background: var(--concrete, #d6d8d3); color: #0d0e11; } .ds-stack li { padding: .22rem .6rem; border: 1.5px solid rgba(13, 14, 17, .6); font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 500; font-size: .82rem; letter-spacing: .03em; }"
+    },
+    {
+      "name": "Formwork Wall",
+      "kind": "card",
+      "refersTo": "formwork-wall",
+      "description": "The stage behind the screens of one app: concrete with joints and tie holes, a desktop frame and a phone frame.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-shot-desk\"></div><div class=\"ds-shot-phone\"></div></div>",
+      "css": ".ds-stage { position: relative; padding: 1.5rem 15% 3rem 1.5rem; background-color: #c8cbc5; background-image: radial-gradient(circle at 1.3rem 1.3rem, rgba(13, 14, 17, .22) 0 3px, transparent 3.6px), linear-gradient(rgba(13, 14, 17, .12) 1px, transparent 1px), linear-gradient(90deg, rgba(13, 14, 17, .1) 1px, transparent 1px); background-size: 14rem 8rem, 100% 8rem, 14rem 100%; } .ds-shot-desk { aspect-ratio: 16 / 10; background: #fff; border: 10px solid #0d0e11; box-shadow: 0 26px 44px -22px rgba(13, 14, 17, .65); } .ds-shot-phone { position: absolute; right: 1.5rem; bottom: 1.5rem; width: 19.5%; aspect-ratio: 9 / 19; background: #fff; border: 7px solid #0d0e11; border-radius: 1.35rem; box-shadow: 0 22px 34px -16px rgba(13, 14, 17, .7); }"
+    },
+    {
+      "name": "Numbered Step",
+      "kind": "custom",
+      "refersTo": "step-number",
+      "description": "One step of the method, on garden green.",
+      "html": "<ol class=\"ds-steps\"><li><h3>Écouter et écrire</h3><p>Je note le besoin avec vos mots.</p></li><li><h3>Dessiner</h3><p>Vous voyez l'application avant qu'elle existe.</p></li></ol>",
+      "css": ".ds-steps { list-style: none; margin: 0; padding: 1.25rem; counter-reset: ds-step; background: var(--garden, #27564a); color: #f3efe6; font-family: var(--text, 'Figtree', 'Segoe UI', sans-serif); } .ds-steps li { counter-increment: ds-step; display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); column-gap: 1.1rem; padding-block: 1.15rem; border-top: 1.5px solid rgba(243, 239, 230, .35); } .ds-steps li::before { content: counter(ds-step); grid-row: span 2; display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border: 2px solid #f3efe6; font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 600; font-size: 1.35rem; } .ds-steps h3 { margin: 0; font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 600; font-size: 1.22rem; } .ds-steps p { margin: .2rem 0 0; color: #dbe7df; }"
+    },
+    {
+      "name": "Career Stair",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Career steps drawn as a stair: each step is 3.5rem higher than the one before.",
+      "html": "<ol class=\"ds-stairs\"><li style=\"--n:0\"><time>2019 – 2023</time><h3>Licence</h3></li><li style=\"--n:1\"><time>2023</time><h3>Stage</h3></li><li style=\"--n:2\"><time>2024</time><h3>Développeur</h3></li></ol>",
+      "css": ".ds-stairs { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; margin: 0; padding: 1.5rem 1.5rem 0; border-bottom: 3px solid #d6d8d3; background: linear-gradient(180deg, #3b3568, #232853); color: #f3efe6; } .ds-stairs li { --rise: 3.5rem; position: relative; min-height: calc(6rem + var(--n) * var(--rise)); padding: 1rem 1rem 1.4rem 1.15rem; border-top: 3px solid #d6d8d3; background: rgba(243, 239, 230, .07); } .ds-stairs li::before { content: \"\"; position: absolute; left: 0; top: -3px; height: calc(var(--rise) + 3px); border-left: 3px solid #d6d8d3; } .ds-stairs li:first-child::before { height: 100%; } .ds-stairs time { display: block; font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 600; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: #ffcf70; } .ds-stairs h3 { margin: .35rem 0 0; font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 600; font-size: 1.12rem; line-height: 1.2; }"
+    },
+    {
+      "name": "Sheet Heading and Title Block",
+      "kind": "custom",
+      "refersTo": "sheet",
+      "description": "The CV sheet: a section heading with a level mark, and the title block that closes the sheet.",
+      "html": "<div class=\"ds-sheet\"><h2 class=\"ds-sheet-h2\">Expérience</h2><div class=\"ds-block\"><div><span>Planche</span><b>Curriculum vitae</b></div><div><span>Lieu</span><b>Antananarivo</b></div><div><span>Date</span><b>2026</b></div></div></div>",
+      "css": ".ds-sheet { padding: 1.25rem; background: #fff; color: #17191d; border: 1px solid #000; } .ds-sheet-h2 { position: relative; margin: 0 0 1rem; padding: 0 0 .4rem 1.3rem; border-bottom: .8pt solid #0d0e11; font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 600; font-size: .85rem; letter-spacing: .18em; text-transform: uppercase; color: #0d0e11; } .ds-sheet-h2::before { content: \"\"; position: absolute; left: 0; bottom: .45rem; border: 6px solid transparent; border-top: 9px solid #17223f; border-bottom: 0; } .ds-block { display: grid; grid-template-columns: 1.3fr 1.3fr 1fr; border: .8pt solid #0d0e11; } .ds-block div { padding: .4rem .6rem; border-left: .8pt solid #0d0e11; } .ds-block div:first-child { border-left: 0; } .ds-block span { display: block; font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 600; font-size: .62rem; letter-spacing: .16em; text-transform: uppercase; color: #474c55; } .ds-block b { font-family: var(--display, 'Jost', 'Century Gothic', sans-serif); font-weight: 600; font-size: .9rem; letter-spacing: .03em; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Villa at Dusk",
+    "overview": "The site is one large house drawn by an architect. The home screen shows the house cut open (a section drawing) at sunset. Then the visitor walks through the rooms. Each room is one part of the story: the studio shows the apps, the plan shows the method, the living room shows the career, the library and the garden show the person, the front door is the contact.\n\nEvery surface uses the same materials. There is a sky that goes from coral to deep night. There is pale grey concrete. There are solid black cut walls. There is warm yellow light in the windows. The plan adds garden green, clay red and pool turquoise. Thin drawing lines, level marks and room names in capitals come from the language of architect drawings.\n\nThe CV is the same world on paper. It is a white A4 sheet with a title block at the bottom, like a real architect sheet. On screen the sheet lies on the night sky. On paper only the sheet prints.",
+    "keyCharacteristics": [
+      "One house, many rooms: each section has its own material as background.",
+      "One light: warm yellow is the only added colour for actions and active states.",
+      "Black is structure: the top beam, the side wall, the frames and the cut walls.",
+      "Square shapes and thick ink borders. Only the phone screen has round corners.",
+      "Two fonts: Jost for what is drawn or named, Figtree for sentences.",
+      "Real app screens are the proof. Drawings are inline SVG, not stock pictures."
+    ],
+    "rules": [
+      {
+        "name": "The One Lamp Rule",
+        "body": "On the dark rooms, Window Light is the only colour that says \"act here\" or \"you are here\". On concrete and on the white sheet, ink or Night Sky does this job (selected tab, focus ring). No other hue is added for actions. Inside drawings, Window Light stays what it is: lamp light (windows, the cut line, the trail, a book spine).",
+        "section": "colors"
+      },
+      {
+        "name": "The Sky Goes Down Rule",
+        "body": "The night rooms follow the order of the sky: dusk, low dusk, night, deep night. A lower room is never lighter than the room above it. Concrete (studio) and garden green (plan) are the two daylight rooms between the sky sections.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cut Wall Rule",
+        "body": "Ink black is structure, not a room background. It is used for the beam, the side wall, frames, borders and cut walls.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Jost is for what is drawn or named: headings, labels, buttons, numbers, drawing text. Figtree is for sentences. Do not set a paragraph in Jost capitals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Short Caps Rule",
+        "body": "Capitals are only for short labels, always with letter-spacing of 0.08em or more. Headings stay in sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hung Object Rule",
+        "body": "A shadow means \"this object hangs or stands here\": a screen, a frame, a sheet, the lit button. Rooms, lists and text blocks never have a shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Square House Rule",
+        "body": "New elements have square corners. Use 2px for a button. Use a large radius only for a phone.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do give each new section one material from the palette as its full-width background.",
+      "Do use Window Light for the main action, the active state and the focus ring on dark rooms. On concrete and on the CV sheet, use ink or Night Sky.",
+      "Do keep night rooms in the order of the sky: `dusk`, `dusk-low`, `night`, `deep`.",
+      "Do pick the second-level text colour by room: `concrete-shade` on concrete, `moss` on garden, `mist` on night, `sheet-soft` on the CV.",
+      "Do frame real screens and pictures with a thick ink border (7px to 10px).",
+      "Do set headings, labels and buttons in Jost, and sentences in Figtree.",
+      "Do keep controls at 2.5rem high or more, and buttons at 3rem or more.",
+      "Do draw new pictures as inline SVG with the drawing classes (ink, paper line, concrete, cut wall).",
+      "Do keep the `prefers-reduced-motion` block that turns all motion off."
+    ],
+    "donts": [
+      "Don't add a second action colour. The app colours stay inside the small square before each app name.",
+      "Don't round corners above 2px, except for a phone screen.",
+      "Don't put a shadow on a room, a list or a text block.",
+      "Don't use ink black as the background of a room.",
+      "Don't write a heading or a paragraph in capitals. Capitals are for short labels only.",
+      "Don't set screen text under 0.78rem.",
+      "Don't replay the light animation on scroll. It runs once, at load.",
+      "Don't change the CV sheet size or its margins: it must print on one A4 page."
+    ]
+  }
+}
