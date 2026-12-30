@@ -324,7 +324,6 @@ Clear and solid, like a lit window.
 - **Lit (primary):** Window Light background, ink text, soft shadow under it.
 - **Hover / Focus:** hover goes to Bright Window and moves up 2px (0.35s, ease-out). Active goes back down. Focus is a 3px Window Light outline at 3px distance; on concrete the outline is ink, on the CV sheet it is Night Sky.
 - **Line (secondary):** transparent, 2px border in the text colour. Hover adds a paper veil at 14 %.
-- **Ink:** ink background, paper text. On concrete only: it opens a live app. Hover goes to the secondary text grey.
 - **Big:** 3.5rem high, padding 1rem 1.7rem, 1.15rem text. Used once, at the front door.
 - **CV toolbar button:** the same two variants, 2.5rem high, 0.9rem text.
 

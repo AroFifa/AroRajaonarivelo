@@ -51,8 +51,6 @@
     'work.hood': 'Under the hood',
     'work.tools': 'Tools',
     'work.hint': 'Tap a screen to see it full size.',
-    'work.open': 'Open the app',
-    'work.openNote': 'It opens empty: each visitor has their own data, in their own browser.',
 
     'appel.altDesk': 'Appel du dimanche on a computer: the office dashboard, 15 classes marked out of 18.',
     'appel.altPhone': 'On a phone: a teacher marks each pupil of the group present or absent.',
